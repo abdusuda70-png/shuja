@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Ahder ders</div>
+    <div class="serch-bar">🔎</div>
+  </header>
+
+  <section class="hero-section">
+    <div class="card" id="continueLearning">
+      <h1 class="header-con">Continue Learning</h1>
+      <div class="the-detail">
+        <div class="pdf">
+        <img class="img" src="img/img/day-5moon.jpg" alt="" width="100px" height="150px">
+      </div>
+      <div class="details">
+        <div class="page-no">
+        <audio id="myAudio" src="sound/shuga_1.aac"></audio>
+        <div class="page">Page <span class="current">14</span> of <span class="total">32</span> . <span class="left">00:00</span> left</div>
+        <div class="progress">
+          <div class="progress-fill"></div>
+        </div>
+        <div class="chapter">
+          <div class="chapter-text">Chapter <span class="no-chapter">1</span>: <span class="ris">Kitab Shuga & Voice sherh</span></div>
+          <div class="teachers-name">Us.Bahru</div>
+           <button class="pause" id="play-btn">
+            &#9654
+           </button>
+        </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ch">
+    <div class="chapter-lists">
+      <button class="all">All</button>
+      <button class="first">Muqedimah</button>
+    </div>
+    <h4 class="lists-active">All Lessons</h4>
+
+   <div class="lessons-container"></div>
+
+  </section>
+
+  <footer class="menu">
+    <div class="liburery-con">
+      <button class="liburery">📚</button>
+      <p>Liburery</p>
+    </div>
+    <div class="book-con" onclick="window.location.href='book.html'" >
+      <button class="book">📖</button>
+      <p>Book</p>
+    </div>
+    <div class="comment">
+      <button class="comment">💬</button>
+      <p>Comment</p>
+    </div>
+    <div class="profile-con">
+      <button class="profile">🎯</button>
+      <p>Profile</p>
+    </div>
+  </footer>
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
