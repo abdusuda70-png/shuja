@@ -10,6 +10,9 @@ body{
 }
 .pdf{
   height: 93vh;
+  display: flex;
+  justify-content: center;
+  border: none;
 }
 
 #myAudio{
