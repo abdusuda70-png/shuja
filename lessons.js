@@ -7,7 +7,7 @@ const lessons = [
     pages: 24,
     duration: 60,
     img: "img/img/tree.jpg",
-    pdf: "pdf/shuja_11.pdf",
+    pdf: "img/img/tree.jpg",
     audio: "sound/shuga_1.aac",
   },
 
