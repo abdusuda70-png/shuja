@@ -4,12 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="header">
-    <div class="logo">Ahder ders</div>
-    <div class="serch-bar">🔎</div>
+    <div class="logo">Ahder Ders</div>
+    <div class="serch-bar">
+      <i class="fa-solid fa-circle-user"></i>
+    </div>
   </header>
 
   <section class="hero-section">
@@ -22,7 +25,7 @@
       <div class="details">
         <div class="page-no">
         <audio id="myAudio" src="sound/shuga_1.aac"></audio>
-        <div class="page">Page <span class="current">14</span> of <span class="total">32</span> . <span class="left">00:00</span> left</div>
+        <div class="page">Page <span class="current">14</span> of <span class="total">32</span> · <span class="left">00:00</span> left</div>
         <div class="progress">
           <div class="progress-fill"></div>
         </div>
@@ -52,19 +55,27 @@
 
   <footer class="menu">
     <div class="liburery-con">
-      <button class="liburery">📚</button>
+      <button class="liburery">
+        <i class="fa-solid fa-book"></i>
+      </button>
       <p>Liburery</p>
     </div>
     <div class="book-con" onclick="window.location.href='book.html'" >
-      <button class="book">📖</button>
+      <button class="book">
+        <i class="fa-solid fa-book-open"></i>
+      </button>
       <p>Book</p>
     </div>
     <div class="comment">
-      <button class="comment">💬</button>
+      <button class="comment">
+        <i class="fa-solid fa-comment"></i>
+      </button>
       <p>Comment</p>
     </div>
     <div class="profile-con">
-      <button class="profile">🎯</button>
+      <button class="profile">
+        <i class="fa-solid fa-user"></i>
+      </button>
       <p>Profile</p>
     </div>
   </footer>
