@@ -8,6 +8,28 @@ body{
   position: relative;
    
 }
+.header{
+  position: fixed; 
+  font-weight: bold;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  padding-top: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-bottom: 1px solid #E2E8F0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  font-size: 20px;
+  color: #0F172A;
+}
+.serch-bar{
+  font-size: 22px;
+  padding: 5px;
+  border-radius: 15px;
+}
 .pdf{
   height: 93vh;
   display: flex;
