@@ -8,7 +8,7 @@ const lessons = [
     duration: 60,
     img: "img/img/tree.jpg",
     pdf: "img/img/tree.jpg",
-    audio: "sound/shuga_1.aac",
+    audio: "sound/shuga_1.mp3",
   },
 
   {
@@ -20,6 +20,6 @@ const lessons = [
     duration: 60,
     img: "img/img/tree.jpg",
     pdf: "img/img/tree.jpg",
-    audio: "sound/shuga_2.aac"
+    audio: "sound/shuga_2.mp3"
   }
 ]
