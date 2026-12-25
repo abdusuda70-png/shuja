@@ -94,7 +94,7 @@ lessons.forEach( lesson => {
 
   container.appendChild(card)
 })
-
+lucide.createIcons();
 // get the last clicked lesson ID
 
 const lasstLessonId = Number(localStorage.getItem('lastLessonId')
