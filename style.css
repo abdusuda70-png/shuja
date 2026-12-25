@@ -6,29 +6,30 @@
    
 }
 body{
-  background: rgb(247, 245, 245);
-  color: rgb(58, 57, 57);
+  background: #F8FAFC;
+  color: #0F766E;
 }
 .header{
   position: fixed; 
   font-weight: bold;
   left: 0;
   right: 0;
-  background: white;
+  background: #FFFFFF;
   display: flex;
   justify-content: space-between;
   padding: 5px;
   padding-top: 20px;
   padding-left: 10px;
   padding-right: 10px;
-  border-bottom: 1px solid lightgray;
-  box-shadow: 0 0 1px rgba(0, 0, 0, .5);
+  border-bottom: 1px solid #E2E8F0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
   font-size: 20px;
+  color: #0F172A;
 }
 .serch-bar{
   font-size: 13px;
   padding: 5px;
-  border: 1px solid rgb(148, 138, 138);
+  border: 1px solid #E2E8F0;
   border-radius: 15px;
 }
 
@@ -38,11 +39,11 @@ body{
 
 .hero-section .card{
   margin-right: 20px;
-  background: white;
+  background: #FFFFFF;
   margin-left: 20px;
-  border: 1px solid lightgray;
-  padding: 18px;
-  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, .15);
+  border: 1px solid #E2E8F0;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
   border-radius: 15px;
   display: flex;
   flex-direction: column;
@@ -52,26 +53,27 @@ body{
   display: flex;
 }
 .hero-section .card .pdf{
-  width: 180px;
+  width: 125px;
 }
 .pdf img{
-  box-shadow: 0px 2px 2px 1px rgba(0, 0, 0, .1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
   border-radius: 10px;
   width: 110px;
   margin-right: 15px;
-  border: 1px solid rgb(226, 224, 224);
+  border: 1px solid #E2E8F0;
 }
 
 .hero-section .header-con{
   display: block;
   width: 100%;
   font-size: 18px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
   font-weight: 600;
+  color: #0F172A;
 }
 
 .hero-section .page-no .page{
-  color: rgb(16, 115, 148);
+  color: #64748B;
   font-size: 12px;
   font-weight: 600;
 }
@@ -93,17 +95,18 @@ body{
 }
 .chapter-text{
   font-weight: bold;
+  color: #64748B;
 }
 .teachers-name{
   margin-top: 6px;
-  color: rgb(179, 172, 172);
+  color: #64748B;
   font-weight: 600;
   font-size: 13px;
 }
  
 .pause{
   background-color: black;
-  color: white;
+  color: #FFFFFF;
   padding: 7px 12px 10px 12px;
   border-radius: 20px;
   border: none;
@@ -150,19 +153,22 @@ body{
   margin-top: 25px;
   margin-left: 3px;
   margin-bottom: 10px;
+  color: #0F172A;
 }
 
 
 /* the cards */
-
+.lessons-container{
+  padding-bottom: 40px;
+}
 .chapter-card{
   display: flex;
   position: relative;
   padding: 10px;
   gap: 15px;
-  border: 1px solid rgb(207, 201, 201);
-  box-shadow: 0px 0px 2px 1px rgba(0, 0, 0, .1);
-  background-color: white;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  background-color:  #FFFFFF;
   border-radius: 10px;
   margin-top: 10px;
 }
@@ -182,12 +188,15 @@ body{
   font-size: 15px;
   font-weight: bolder;
   width: 60%;
+  color: #0F172A;
   margin-bottom: 5px;
 }
-
+.teachers-name{
+  color: #64748B;
+}
 .card-ditail .pdf-discription{
   font-size: 13px;
-  color: rgb(18, 118, 151);
+  color: #64748B;
 }
 
 /* the footer */
@@ -211,15 +220,20 @@ body{
 }
 
 .menu div button{
+  color: #64748B;          /* ያልተመረጠ፡ ግራጫ */
+  background: none;
   border: none;
-  font-size: 18px;
-  margin-bottom: 4px;
+  font-size: 20px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
 }
 
 .menu div .liburery{
-  border: 1px solid rgb(141, 134, 134);
-  padding: 5px;
-  border-radius: 10px;
+  color: #0F172A;          /* የተመረጠ፡ ቲል */
+  font-weight: 600;
 }
 
 .menu div p{
