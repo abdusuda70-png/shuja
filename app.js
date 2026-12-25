@@ -83,10 +83,12 @@ lessons.forEach( lesson => {
    <p class='title'>${lesson.title}</p>
    <p class='teachers-name'>
    ${lesson.teacher}</p>
-   <p class='pdf-discription'>PDF .${lesson.pages} pg / audio ${lesson.duration}m</p>
+   <p class='pdf-discription'>PDF · ${lesson.pages} pg • Audio ${lesson.duration}m</p>
    
   </div>
-  <div class='download' >❕</div>
+  <div class='download' >
+    <i class="fa-solid fa-download"></i>
+  </div>
   `;
      
 
