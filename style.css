@@ -38,9 +38,9 @@ body{
 }
 
 .hero-section .card{
-  margin-right: 20px;
+  margin-right: 10px;
   background: #FFFFFF;
-  margin-left: 20px;
+  margin-left: 10px;
   border: 1px solid #E2E8F0;
   padding: 14px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.04);
@@ -119,7 +119,7 @@ body{
 
 .ch{
   margin-top: 25px;
-  margin: 20px ;
+  margin: 10px ;
   display: flex;
   flex-direction: column;
   margin-bottom: 70px;
