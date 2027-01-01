@@ -3,73 +3,136 @@
   padding: 0;
   font-family: "Plus Jakarta Sans", "Noto Sans Ethiopic", "Noto Naskh Arabic", sans-serif;
   box-sizing: border-box;
-   
+}
+html{
+  scroll-behavior: smooth;
 }
 body{
-  background: #F8FAFC;
+  background-color: #F9F7F2;
   color: #0F766E;
+  width: 100%;
+  height: 100vh;
+  background-position: top center;
+  background: url(img/bg.webp)no-repeat center center / cover;
+  background-attachment: fixed; 
+  background-position: top center;
 }
 .header{
-  position: fixed; 
-  font-weight: bold;
+  position: sticky; 
+  font-weight: 800;
   left: 0;
   right: 0;
-  background: #FFFFFF;
   display: flex;
+  background-color: white;
+  background-position: top center;
   justify-content: space-between;
   padding: 5px;
   padding-top: 20px;
-  padding-left: 10px;
+  padding-left: 15px;
   padding-right: 10px;
-  border-bottom: 1px solid #E2E8F0;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-  font-size: 20px;
-  color: #0F172A;
+  padding-bottom: 12px;
+  font-size: 26px;
+  color: #145340;
+  position: fixed;
+  z-index: 10000;
+  background: url(img/bg.webp)no-repeat center center / cover;
+  background-position: top center;
+}
+.logo{
+  font-family: 'jakarta sans';
+  font-weight: 600;
+}
+.icons{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.search{
+  font-size: 18px;
+  font-weight: 200;
 }
 .serch-bar{
-  font-size: 13px;
-  padding: 5px;
-  border: 1px solid #E2E8F0;
-  border-radius: 15px;
+  font-size: 18px;
+  border-radius: 80%;
+  background: rgb(237, 234, 234);
+  color: #0F172A;
+  border: 2px solid #C49A45;
+  padding: 2px;
 }
-
-.hero-section{
+ 
+.continues{
   padding-top: 75px;
+  font-weight: bold;
+  padding-left: 16px;
+  color: #0F172A;
+  font-size: 18px;
 }
-
+.hero-section{
+  margin-top: 15px; 
+}
+ 
 .hero-section .card{
-  margin-right: 10px;
-  background: #FFFFFF;
-  margin-left: 10px;
-  border: 1px solid #E2E8F0;
+  margin-right: 15px;
+  background-position: top right;
+  margin-left: 15px;
+  background: url(img/cardimg.webp) top right / 284px 184px no-repeat;
+  border: 1px solid #78550e;
   padding: 14px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 8px 24px rgba(13, 74, 54, 0.08);
   border-radius: 15px;
   display: flex;
   flex-direction: column;
+  background-color: rgb(252, 247, 247);
+  background-position: right top;
 }
 
 .the-detail{
   display: flex;
 }
 .hero-section .card .pdf{
-  width: 125px;
+  width: 135px;
+  height: 130px;
+  margin-right: 14px;
+  background: url(img/cardimg.jpg)  no-repeat center center / cover;
 }
 .pdf img{
   box-shadow: 0 2px 8px rgba(0,0,0,0.04);
   border-radius: 10px;
-  width: 110px;
+  width: 85px;
   margin-right: 15px;
   border: 1px solid #E2E8F0;
 }
-
-.hero-section .header-con{
-  display: block;
+.details{
   width: 100%;
-  font-size: 18px;
-  margin-bottom: 10px;
+}
+.hero-section .header-con{
+  display: flex;
+  border: none;
+  gap: 10px;
+  font-size: 11px;
+  margin-top:6px;
+  margin-bottom:12px;
   font-weight: 600;
-  color: #0F172A;
+  width: 270px;
+  color: #37393d;
+  border-radius: 15px;
+  border: 1px solid rgb(230, 227, 227);
+}
+.hero-section .header-con .cur{
+  background-color: lightgray;
+  height: 100%;
+  padding: 3px;
+  border-radius: 10px;
+  padding-left: 10px;
+  padding-top: 5px;
+  padding-right: 10px;
+}
+.hero-section .header-con .con{
+  padding: 3px;
+  border-radius: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
 }
 
 .hero-section .page-no .page{
@@ -82,20 +145,24 @@ body{
   background: rgb(233, 223, 223);
   width: 100%;
   height: 7px;
-  margin-top: 10px;
+  margin-top: 5px;
   border-radius: 15px;
-  margin-bottom: 15px;
+  margin-bottom: 5px;
 }
-
+.chapter{
+  margin-top: 10px;
+}
 .hero-section .progress .progress-fill{
-  background: blue;
+  background: #C49A45;
   width:0%; 
   height: 100%;
   border-radius: 15px;
 }
 .chapter-text{
   font-weight: bold;
-  color: #64748B;
+  font-size: 22px;
+  font-family: 'jakarta sans';
+  color: #0F172A;
 }
 .teachers-name{
   margin-top: 6px;
@@ -105,48 +172,91 @@ body{
 }
  
 .pause{
-  background-color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  background-color: #145340;
   color: #FFFFFF;
-  padding: 7px 12px 10px 12px;
-  border-radius: 20px;
+  border-radius: 8px;
   border: none;
   align-items: center;
   justify-items: center;
-  margin-top: 10px;
+  font-size: 11px;
+  width: 300px;
+  padding: 10px;
+  margin-right: 15px;
 }
-
+.pause .icon{
+  font-size: 6px;
+  border: 2px solid white;
+  padding: 3px;
+  border-radius: 20px;
+}
+.pause p {
+  font-size: 15px;
+}
+.bookmark{
+  border: 1px solid lightgray;
+  padding: 5px;
+  border-radius: 10px;
+  color: #0F172A;
+  background-color: transparent;
+}
 /* chapters section */
 
 .ch{
-  margin-top: 25px;
-  margin: 10px ;
+  margin: 15px ;
+  margin-top: 22px;
   display: flex;
   flex-direction: column;
-  margin-bottom: 70px;
+  padding-bottom: 70px;
 }
 
 .chapter-lists{
   display: flex;
   gap: 10px;
   padding-left: 4px;
+  height:25px;
+}
+.plays{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 1px;
+  align-items: center;
+  margin-top: 18px;
 }
 
-.actives{
-  color: white;
-  background-color: rgb(90, 90, 252);
-  border: none;
-}
 
 .chapter-lists .all{
-  padding: 7px 13px 7px 13px;
+  padding-top: -8px;
+  padding-bottom: -8px;
+  padding-right: 14px;
+  padding-left: 14px;
+  border: none;
+  border: 1px solid rgb(189, 184, 184);
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.chapter-lists button{
+  padding: 3px;
+  padding-left: 14px;
+  padding-right: 14px;
+  font-size: 12px;
   border: 1px solid rgb(189, 184, 184);
   border-radius: 15px;
 }
-
-.chapter-lists .first{
-  padding: 7px 13px 7px 13px;
-  border: 1px solid rgb(189, 184, 184);
-  border-radius: 15px;
+.actives{
+  color: white;
+  background-color:  #145340;
+  border: none;
+}
+.see-con{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .lists-active{
@@ -156,6 +266,14 @@ body{
   color: #0F172A;
 }
 
+.seemore{
+  margin-top: 25px;
+  margin-left: 3px;
+  margin-bottom: 10px;
+  color: rgb(129, 127, 127);
+  font-size: 14px;
+  font-weight: 600;
+}
 
 /* the cards */
 .lessons-container{
@@ -164,7 +282,7 @@ body{
 .chapter-card{
   display: flex;
   position: relative;
-  padding: 10px;
+  padding: 12px;
   gap: 15px;
   border: 1px solid #E2E8F0;
   box-shadow: 0 2px 8px rgba(0,0,0,0.04);
@@ -180,12 +298,12 @@ body{
 
 .download{
   position: absolute;
-  right: 20px;
-  top: 30px;
+  right: 7px;
+  top: 20px;
 }
  
 .card-ditail .title{
-  font-size: 15px;
+  font-size: 14px;
   font-weight: bolder;
   width: 60%;
   color: #0F172A;
@@ -193,6 +311,8 @@ body{
 }
 .teachers-name{
   color: #64748B;
+  font-size: 15px;
+  margin-bottom: 10px;
 }
 .card-ditail .pdf-discription{
   font-size: 13px;
