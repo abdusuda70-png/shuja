@@ -9,21 +9,22 @@ body{
    
 }
 .header{
-  position: fixed; 
-  font-weight: bold;
+  position: sticky; 
+  font-weight: 800;
   left: 0;
   right: 0;
-  background: #FFFFFF;
   display: flex;
+  background: url(img/shujabg.webp) no-repeat center center / cover;
+  background-position: top center;
   justify-content: space-between;
   padding: 5px;
   padding-top: 20px;
-  padding-left: 10px;
+  padding-left: 15px;
   padding-right: 10px;
-  border-bottom: 1px solid #E2E8F0;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-  font-size: 20px;
-  color: #0F172A;
+  font-size: 26px;
+  color: #145340;
+  position: fixed;
+  z-index: 10000;
 }
 .serch-bar{
   font-size: 22px;
