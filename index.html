@@ -16,47 +16,67 @@
 
 <body>
   <header class="header">
-    <div class="logo">Ahder Ders</div>
-    <div class="serch-bar">
-      <i data-lucide="user"></i>
+    <div class="logo">Kitab Shuja</div>
+    <div class="icons">
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <div class="serch-bar">
+        <i class="fa-solid fa-user"></i>
+      </div>
     </div>
   </header>
-
+  <p class="continues"></p>
   <section class="hero-section">
     <div class="card" id="continueLearning">
-      <h1 class="header-con">Continue Learning</h1>
+      <div class="header-con">
+        <p class="cur">CURRENT STUDY</p> 
+        <p class="con">CONTINUE LEARNING</p>
+      </div>
       <div class="the-detail">
         <div class="pdf">
-          <img class="img" src="img/img/day-5moon.jpg" alt="" width="100px" height="150px">
         </div>
         <div class="details">
           <div class="page-no">
             <audio id="myAudio" src="sound/shuga_1.aac"></audio>
-            <div class="page">Page <span class="current">14</span> of <span class="total">32</span> · <span
-                class="left">00:00</span> left</div>
-            <div class="progress">
-              <div class="progress-fill"></div>
-            </div>
             <div class="chapter">
-              <div class="chapter-text">Chapter <span class="no-chapter">1</span>: <span class="ris">Kitab Shuga & Voice
-                  sherh</span></div>
+              <div class="chapter-text">Chapter 1: Muqedimeh (introduction)</div>
               <div class="teachers-name">Us.Bahru</div>
-              <button class="pause" id="play-btn">
-                 ▶
-              </button>
+              <div class="progress">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="page">
+                Page <span class="current">1</span> of <span class="total">32</span> · <spanclass="left">00:00</span> left
+              </div>
             </div>
           </div>
         </div>
+      </div>
+      <div class="plays">
+        <button class="pause" id="play-btn">
+          <div class="icon">
+            <i class="fa-solid fa-play"></i>
+          </div>
+          <p class="resume">Resume Lesson</p>
+        </button>
+        <button class="bookmark">
+          <i data-lucide="bookmark"></i>
+        </button>
       </div>
     </div>
   </section>
 
   <section class="ch">
     <div class="chapter-lists">
-      <button class="all">All</button>
-      <button class="first">Muqedimah</button>
+      <button id="lists" class="all">All Lessons</button>
+      <button id="lists" class="first">Muqedimah</button>
+      <button id="lists" class="second">Kitab Ateharah</button>
     </div>
-    <h4 class="lists-active">All Lessons</h4>
+
+    <div class="see-con">
+      <h4 class="lists-active">All Lessons</h4>
+      <div class="seemore">See All</div>
+    </div>
 
     <div class="lessons-container"></div>
 
@@ -77,15 +97,9 @@
     </div>
     <div class="comment">
       <button class="comment">
-        <i data-lucide="message-circle"></i>
+        <i data-lucide="file-text"></i>
       </button>
-      <p>Comment</p>
-    </div>
-    <div class="profile-con">
-      <button class="profile">
-        <i data-lucide="user"></i>
-      </button>
-      <p>Profile</p>
+      <p>Note</p>
     </div>
   </footer>
   <script>lucide.createIcons();</script>
