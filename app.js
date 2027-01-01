@@ -1,19 +1,7 @@
 let audio = document.querySelector('#myAudio')
 const btn = document.querySelector('.pause')
 
-btn.addEventListener('click', function(){
-  if(audio.paused){
-    audio.play();
-    btn.innerHTML = '⏸'
-  }else{
-    audio.pause()
-    btn.innerHTML = '▶'
-  }
-
-  audio.addEventListener('ended', function(){
-    btn.innerHTML = '▶'
-  })
-})
+ 
 
 
 // the first phase of the audio has been finished
@@ -40,25 +28,26 @@ function time (second){
 
 // the choice serch buttons
  
+const lesson = document.querySelectorAll('#lists');
 const all = document.querySelector('.all');
 const first = document.querySelector('.first');
+const second = document.querySelector('.second');
+const listText = document.querySelector('.lists-active');
 
-all.classList.add('actives');
+all.classList.add('actives')
 
-first.addEventListener('click', function(){
-  first.classList.add('actives');
-  if(all.classList.contains('actives')){
-    all.classList.remove('actives')
+lesson.forEach( lists =>{      
+  lists.addEventListener('click', function(){
+    lesson.forEach(item =>{
+      item.classList.remove('actives')
+    })
+      lists.classList.add('actives')
+  })
+})
+ 
 
-  }
-});
 
-all.addEventListener('click', function(){
-  all.classList.add('actives');
-  if(first.classList.contains('actives')){
-    first.classList.remove('actives')
-  }
-  });
+
 
 // creating the lessons container 
 
@@ -77,21 +66,36 @@ lessons.forEach( lesson => {
   })
   card.className = 'chapter-card';
   card.innerHTML = `
-  <img class='card-img' width='60px' height='80px' src= ${lesson.img}>
-
   <div class='card-ditail'>
    <p class='title'>${lesson.title}</p>
-   <p class='teachers-name'>
-   ${lesson.teacher}</p>
-   <p class='pdf-discription'>PDF · ${lesson.pages} pg • Audio ${lesson.duration}m</p>
+   <p class='pdf-discription'>${lesson.teacher} . <i class="fa-solid fa-headphones"></i> ${lesson.duration}m Audio <i class="fa-solid fa-file"></i> PDF</p>
    
   </div>
   <div class='download' >
-    <i class="fa-solid fa-download"></i>
+    <i data-lucide="download"></i>
   </div>
   `;
-     
-
+    
+  const muqedimeh = document.querySelector('.first');
+  const all = document.querySelector('.all');
+  
+first.addEventListener('click', function(){
+  if(lesson.chapter == 1){
+    card.style.display = 'flex'
+  }else{
+    card.style.display = 'none'
+  }
+})
+second.addEventListener('click', function(){
+  if(lesson.chapter == 2){
+    card.style.display = 'flex'
+  }else{
+    card.style.display = 'none'
+  }
+})
+all.addEventListener('click', function(){
+  card.style.display = 'flex';
+})
   container.appendChild(card)
 })
 lucide.createIcons();
@@ -102,7 +106,7 @@ const lasstLessonId = Number(localStorage.getItem('lastLessonId')
 
 // Find that lesson 
 
- 
+
 
 // Display it in a continue learning 
 
