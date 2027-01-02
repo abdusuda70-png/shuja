@@ -108,6 +108,17 @@ const lasstLessonId = Number(localStorage.getItem('lastLessonId')
 
 
 
-// Display it in a continue learning 
+// install the server worker
+
+if("serviceWorker" in navigation){
+  navigator.serviceWorker.register("./sw.js");
+then(()=>{
+  console.log("service Worker registerd");
+})
+.catch(error => {
+  console.log("Registration faild:" , error);
+})
+}
+
 
  
